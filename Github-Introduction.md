@@ -1,5 +1,3 @@
-Welcome to the TSM wiki!
-
 ## Github
 
 *Issue* -> es la mejor forma en la que podemos generar una conversación, oportunidades de mejora, bugs, documentación, etc...
