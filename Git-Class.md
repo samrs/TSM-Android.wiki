@@ -37,3 +37,37 @@ Lets change our settings
 **git checkout -b** Create a branch and move to that one
 
 **git branch --all** Review all the branches in the repository
+
+
+git add
+
+git commit
+
+git commit -m "cambios commit" //commit con mensaje
+
+git commit -a //agregar todos los archivos (git add)
+
+git commit -a -m "cambios del commit" //commit con add 
+y con mensaje
+
+git checkout // mover entre branch
+git checkout -b // generar un branch y moverme a el
+
+git merge [branch] // junta dos branch (donde estoy parado llamo
+los cambios del branch)
+
+git branch -d [branch] // borra un branch
+
+git branch //muestra todos los branch del repositorio local
+git branch --all //muestra los branch locales y del remoto
+
+git log //historial de cambios repositorio
+
+git log --oneline --graph --decorate --all
+
+git config --global alias.[alias] // shortcut 
+para commandos
+
+git clone [url.git] //clonar repositorio
+
+git push // manda los cambios de local al repositorio de github
